@@ -1,7 +1,8 @@
 # 🎯 SubliLab Pro — Süblimasyon Baskı & 3D Vakum Pres Stüdyosu
 
 ![SubliLab Pro Banner](./sublilab-github-social-preview.png)
-[SubliLab Pro Canlı Demo](https://demosise.free.nf/SubliLab/S%C3%BCblimasyon_Bask%C4%B1_Sayfas%C4%B1.html)
+
+🌐 **Canlı Demo:** [SubliLab Pro Uygulamasını Aç](https://demosise.free.nf/SubliLab/S%C3%BCblimasyon_Bask%C4%B1_Sayfas%C4%B1.html)
 
 **SubliLab Pro**, süblimasyon baskı atölyeleri için geliştirilmiş; milimetrik kalıp hazırlama, akıllı telefon kılıfı kamera kesim maskesi, otomatik 300 DPI aynalı yazıcı çıktısı ve sesli 3D Vakum Heat Press kronometresini birleştiren uçtan uca üretim platformudur.
 
